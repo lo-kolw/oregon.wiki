@@ -1,9 +1,15 @@
 # Welcome to the oregon wiki!
 
-initial password: OAH137
+## Downaloading...
+To download Oregon, we use npm, Node, and libraries.  
+Use the command below:
+```
+npm install oregonserver
+```
 
 ## Initializating.
 
+initial password: OAH137
 In this document, we will learn how to use Oregon—well, it's quite easy.  
 To get started, we'll use the code example shown in the README.  
 
